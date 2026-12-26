@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e4">
+  <title>Still &amp; Becoming — A quiet journey of faith</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Still and Becoming home"><span class="brand-mark">✳</span><span>still <i>&amp;</i> becoming</span></a>
+      <div class="top-actions"><span class="save-status"><i></i> All progress saved</span><button class="icon-btn" id="sound-toggle" title="Toggle gentle sounds" aria-label="Toggle sound">♫</button><button class="avatar" title="Your quiet space">✧</button></div>
+    </header>
+    <section class="currency-row" aria-label="Your currencies">
+      <article class="currency-card grace-card"><div class="currency-icon">✺</div><div><span class="currency-name">GRACE</span><strong id="grace-value">0</strong><small><span id="gps-value">0</span> per second</small></div><span class="currency-note">your light, growing</span></article>
+      <article class="currency-card virtue-card"><div class="currency-icon">❋</div><div><span class="currency-name">VIRTUES</span><strong id="virtue-value">0 <em>/ 12</em></strong><small id="virtue-current">A heart made open</small></div><span class="currency-note">what you carry</span></article>
+      <article class="currency-card faith-card"><div class="currency-icon">☼</div><div><span class="currency-name">FAITH</span><strong id="faith-value">0</strong><small id="faith-bonus">A quiet beginning</small></div><span class="currency-note">the eternal becoming</span></article>
+    </section>
+    <nav class="main-nav" aria-label="Game sections"><button class="nav-tab active" data-tab="journey"><span>⌂</span> The journey</button><button class="nav-tab" data-tab="journal"><span>▤</span> Journal <b id="journal-count">0</b></button><button class="nav-tab" data-tab="appearance"><span>◌</span> Appearance</button><div class="nav-spacer"></div><span class="chapter-label"><i></i><span id="phase-label">THE LIFE OF JESUS</span></span></nav>
+    <main>
+      <section class="tab-panel active" id="journey-panel">
+        <div class="journey-grid">
+          <div class="story-column">
+            <div class="eyebrow" id="chapter-kicker">CHAPTER ONE · THE BEGINNING</div>
+            <h1 id="chapter-title">A promise<br><em>in the quiet.</em></h1>
+            <p class="chapter-copy" id="chapter-copy">Every great journey begins softly. In a humble place, beneath an open sky, hope entered the world.</p>
+            <div class="progress-wrap"><div class="progress-label"><span>YOUR STORY</span><span id="progress-label">0 of 11 moments</span></div><div class="progress-track"><div id="story-progress" class="progress-fill"></div></div></div>
+            <div class="scene" id="scene" aria-label="An illustrated landscape that grows with your journey">
+              <div class="scene-sky"><div class="sun-glow"></div><div class="sun"></div><div class="star star-one">✦</div><div class="star star-two">✧</div><div class="star star-three">·</div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div></div>
+              <div class="distant-hills"></div><div class="middle-hills"></div><div class="foreground-hill"></div>
+              <div class="water"></div><div class="path"></div>
+              <div class="scene-tree"><div class="tree-crown crown-a"></div><div class="tree-crown crown-b"></div><div class="tree-crown crown-c"></div><div class="tree-trunk"></div></div>
+              <div class="scene-cross"><i></i><b></b></div><div class="scene-shimmer"></div>
+              <div class="scene-caption"><span id="scene-caption">BETHLEHEM · A NEW LIGHT</span><span>✧</span></div>
+              <button id="prayer-button" class="prayer-button" aria-label="Pause for prayer and earn grace"><span class="prayer-orbit"></span><span class="prayer-symbol">✧</span><span class="prayer-label">pause &amp; pray</span><span class="prayer-hint">tap to gather grace</span></button>
+              <div id="float-layer" class="float-layer" aria-hidden="true"></div>
+            </div>
+            <div class="prayer-footnote"><span class="tiny-spark">✧</span> A moment of stillness is a moment of grace.</div>
+            <div class="teaching-card"><div class="teaching-icon">❝</div><div><div class="eyebrow">A THOUGHT TO CARRY</div><p id="teaching-text">“The light shines in the darkness, and the darkness has not overcome it.”</p><span id="teaching-source">JOHN 1:5</span></div><button id="reflect-button" class="text-button">Reflect <span>↗</span></button></div>
+            <div class="affirmation-banner hidden" id="affirmation-banner"><span>✺</span><div><small>A WORD FOR YOUR JOURNEY</small><p id="banner-affirmation"></p></div><button id="dismiss-banner" aria-label="Dismiss">×</button></div>
+          </div>
+          <aside class="right-column">
+            <div class="section-heading"><div><div class="eyebrow">GROW AT YOUR OWN PACE</div><h2>Gentle practices</h2></div><span class="leaf-mark">❧</span></div>
+            <p class="aside-intro">Each small practice brings a little more light into the world.</p>
+            <div class="upgrade-list" id="upgrade-list"></div>
+            <div class="milestone-card" id="milestone-card"><div class="milestone-top"><span class="milestone-icon">✧</span><span class="eyebrow">NEXT STORY MOMENT</span></div><h3 id="next-title">The Nativity</h3><p id="next-description">A promise begins in the humblest of places.</p><div class="milestone-bottom"><span class="cost-label">REQUIRES <b id="next-cost">10</b> GRACE</span><button class="continue-button" id="continue-button">Continue <span>→</span></button></div></div>
+            <div class="spirit-card hidden" id="spirit-card"><div class="spirit-orb">☼</div><div class="eyebrow">THE AGE OF THE SPIRIT</div><h3>Your story continues<br>in how you live.</h3><p>Pause, reflect, and let the fruits of the Spirit take root in you.</p><div class="reflection-meter"><div class="meter-head"><span>QUIET REFLECTION</span><b id="reflection-label">0 / 100</b></div><div class="meter-track"><div id="reflection-fill"></div></div></div><button class="reflection-button" id="reflection-button">Take a moment <span>✧</span></button></div>
+            <div class="prestige-card hidden" id="prestige-card"><div class="eyebrow">WHEN YOU FEEL READY</div><h3 id="prestige-title">Surrender to Jesus</h3><p id="prestige-description">Begin again with a heart made new. Your Journal and all you have learned will remain.</p><div class="prestige-reward"><span class="reward-gem">❋</span><span><b id="prestige-reward-title">The virtue of Love</b><small>Permanent grace multiplier · +50%</small></span><b class="reward-plus">+1</b></div><button id="prestige-button" class="surrender-button">Surrender to Jesus <span>→</span></button><small class="ready-note" id="prestige-note">Your next chapter is waiting gently.</small></div>
+            <div class="journey-note"><span>✧</span><p>There is no rush here.<br>Take what you need, leave what you don't.</p></div>
+          </aside>
+        </div>
+      </section>
+      <section class="tab-panel journal-panel" id="journal-panel"><div class="page-heading"><div class="eyebrow">A RECORD OF YOUR BECOMING</div><h1>Your <em>Journal</em></h1><p>Every lesson, virtue, and quiet word you have gathered—kept here, always.</p></div><div class="journal-tabs"><button class="journal-filter active" data-filter="all">All <span id="all-count">0</span></button><button class="journal-filter" data-filter="teachings">Teachings</button><button class="journal-filter" data-filter="virtues">Virtues</button><button class="journal-filter" data-filter="affirmations">Affirmations</button></div><div id="journal-content" class="journal-grid"></div><div id="journal-empty" class="empty-state"><span>✧</span><h3>Your story is just beginning.</h3><p>As you journey, every teaching and affirmation will find a home here.</p></div></section>
+      <section class="tab-panel appearance-panel" id="appearance-panel"><div class="page-heading"><div class="eyebrow">MAKE THIS SPACE YOURS</div><h1>A softer <em>light.</em></h1><p>Choose the colors and words that help you feel at home. New ways of seeing unlock with Faith.</p></div><div class="appearance-section"><div class="appearance-title"><div><h2>Landscapes</h2><p>Each one, a different way the light falls.</p></div><span>SKINS</span></div><div class="theme-grid" id="theme-grid"></div></div><div class="appearance-section font-section"><div class="appearance-title"><div><h2>Words &amp; type</h2><p>Choose a voice that feels like your own.</p></div><span>FONTS</span></div><div class="font-grid" id="font-grid"></div></div><div class="sound-preference"><span class="sound-icon">♫</span><div><b>Gentle sounds</b><small>A soft chime for each moment of grace.</small></div><button id="sound-switch" class="toggle-switch" aria-label="Toggle sounds"><span></span></button></div></section>
+    </main>
+    <footer><span>✧</span> A quiet space for reflection <span class="footer-dot">·</span> Your journey is yours alone</footer>
+  </div>
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="affirmation-modal"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div class="modal-sparkle">✺</div><div class="eyebrow" id="modal-kicker">A NEW BEGINNING</div><h2 id="modal-title">Grace makes<br><em>all things new.</em></h2><div class="modal-rule"><span>✧</span></div><p id="modal-quote">I am rooted in love, guided by prayer.</p><small id="modal-caption">CARRY THIS WITH YOU</small><button class="modal-continue" id="modal-continue">Continue gently <span>→</span></button></div></div>
+  <script src="game.js"></script>
+</body>
+</html>
